@@ -1,0 +1,25 @@
+{
+  "replacements": [
+    {
+      "slide_index": 2,
+      "shape_path": "group_1/shape_4",
+      "target": "text",
+      "original_text": "设备稼动率：95.2%",
+      "new_text": "设备稼动率：97.8%",
+      "source": "本次资料.xlsx#汇总!B6",
+      "confidence": 0.98,
+      "action": "replace"
+    },
+    {
+      "slide_index": 4,
+      "shape_path": "shape_7",
+      "target": "text",
+      "original_text": "改善措施已完成全部验证",
+      "new_text": null,
+      "source": null,
+      "confidence": 0.0,
+      "action": "needs_review",
+      "reason": "本次资料只提供了三项措施中的两项验证结果，不能推断全部完成。"
+    }
+  ]
+}
